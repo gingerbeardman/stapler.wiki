@@ -1,1 +1,3 @@
-Welcome to the stapler wiki!
+Welcome to the Stapler wiki!
+
+Please see contents list in sidebar.
