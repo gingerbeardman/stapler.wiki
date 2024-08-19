@@ -1,4 +1,4 @@
-# Wait before reading Command
+## Wait before reading Command
 
 - Set the delay to 200 milliseconds (0.2 seconds)  
     `defaults write com.gingerbeardman.Stapler CommandKeyDelay -int 200`
