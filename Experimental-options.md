@@ -1,4 +1,4 @@
-## New Document Selector
+## New Document Selector on Launch
 
 Default: Show
 
