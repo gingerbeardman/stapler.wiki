@@ -2,7 +2,7 @@
 
 Default: Show
 
-- Don't show new document selector, just create a blank document  
+- Don't show new document selector  
     `defaults write com.gingerbeardman.Stapler ShowNewDocumentSelector -bool false`
 
 - Read the current value  
