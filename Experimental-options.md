@@ -8,7 +8,7 @@ Default: Show
 - Read the current value  
     `defaults read com.gingerbeardman.Stapler ShowNewDocumentSelector `
 
-- Remove the current value  
+- Remove your custom value  
     `defaults delete com.gingerbeardman.Stapler ShowNewDocumentSelector `
 
 ## Wait before testing Command key
@@ -21,6 +21,6 @@ Default: 100
 - Read the current delay value  
     `defaults read com.gingerbeardman.Stapler CommandKeyDelay`
 
-- Remove the current value  
+- Remove your custom value  
     `defaults delete com.gingerbeardman.Stapler CommandKeyDelay`
 
