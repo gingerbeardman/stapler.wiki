@@ -1,3 +1,3 @@
 Welcome to the Stapler wiki!
 
-Please see contents list in sidebar.
+[Experimental options](https://github.com/gingerbeardman/stapler/wiki/Experimental-options)
