@@ -1,7 +1,6 @@
-<!--
 ## New Document Selector on Launch
 
-Note: there will be a user interface toggle menu for this
+Note: there is also a user interface toggle for this in the Stapler menu
 
 Default: Show
 
@@ -13,8 +12,6 @@ Default: Show
 
 - Remove your custom value  
     `defaults delete com.gingerbeardman.Stapler ShowNewDocumentSelector `
-
--->
 
 ## Wait before testing Command key
 
