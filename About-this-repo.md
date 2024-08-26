@@ -18,6 +18,8 @@ This can be summarised as follows:
 
 ### Releases
 - always include changelog
+- app is notarized
+- app is Universal Intel/ARM native
 
 ### Wiki
 - for extended "power user" information
