@@ -28,7 +28,7 @@ This can be summarised as follows:
 
 ### Model repos
 
-Here are some repos that I've enjoyed contributing to:
+Here are some repos run in a similar way that I've enjoyed contributing to:
 
 - [Keka](https://github.com/aonez/Keka)
 - [ImageMagick](https://github.com/ImageMagick/ImageMagick)
