@@ -1,4 +1,4 @@
 Welcome to the Stapler wiki!
 
-- [About this repo](https://github.com/gingerbeardman/stapler/wiki/About-this-repo)
+- [About this project](https://github.com/gingerbeardman/stapler/wiki/About-this-project)
 - [Experimental options](https://github.com/gingerbeardman/stapler/wiki/Experimental-options)
