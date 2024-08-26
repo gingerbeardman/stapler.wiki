@@ -23,3 +23,9 @@ This can be summarised as follows:
 
 ### Wiki
 - for extended "power user" information
+
+----
+
+### Moel repos
+- [Keka](https://github.com/aonez/Keka)
+- [ImageMagick](https://github.com/ImageMagick/ImageMagick)
